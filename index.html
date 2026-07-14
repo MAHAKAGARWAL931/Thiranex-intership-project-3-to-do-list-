@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | JavaScript Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h2>TaskFlow</h2>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Dashboard</a></li>
+
+            <li><a href="#">Tasks</a></li>
+
+            <li><a href="#">Analytics</a></li>
+
+            <li><a href="#">Settings</a></li>
+
+        </ul>
+
+        <button id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>JavaScript Logic & State Management</h1>
+
+        <p>
+
+            A modern Task Management Application demonstrating CRUD operations,
+            DOM Manipulation, Event Handling and Local Storage.
+
+        </p>
+
+    </section>
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <section class="dashboard">
+
+        <div class="card">
+
+            <h3>Total Tasks</h3>
+
+            <span id="totalTask">0</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Completed</h3>
+
+            <span id="completedTask">0</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Pending</h3>
+
+            <span id="pendingTask">0</span>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TASK FORM ================= -->
+
+    <section class="task-form">
+
+        <h2>Add New Task</h2>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="taskTitle"
+                placeholder="Task Title"
+                required>
+
+            <textarea
+                id="taskDesc"
+                placeholder="Task Description"
+                required></textarea>
+
+            <input
+                type="date"
+                id="taskDate"
+                required>
+
+            <select id="priority">
+
+                <option value="High">High Priority</option>
+
+                <option value="Medium">Medium Priority</option>
+
+                <option value="Low">Low Priority</option>
+
+            </select>
+
+            <button type="submit">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Task
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search">
+
+        <input
+            type="text"
+            id="searchTask"
+            placeholder="Search Tasks...">
+
+    </section>
+
+    <!-- ================= FILTER ================= -->
+
+    <section class="filters">
+
+        <button class="filter active" data-filter="all">
+
+            All
+
+        </button>
+
+        <button class="filter" data-filter="completed">
+
+            Completed
+
+        </button>
+
+        <button class="filter" data-filter="pending">
+
+            Pending
+
+        </button>
+
+    </section>
+
+    <!-- ================= TASK LIST ================= -->
+
+    <section id="taskContainer">
+
+        <!-- JavaScript will generate task cards here -->
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            Developed by Mahak Agarwal ❤️
+
+        </p>
+
+        <p>
+
+            HTML5 | CSS3 | JavaScript | Local Storage
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
